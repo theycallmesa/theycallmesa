@@ -26,7 +26,7 @@ Now I bring that mix of **enterprise battle scars and startup scrappiness** to t
 ---
 
 ### 📌 Highlighted Project
-- **Omnichannel Messaging & Automation Ecosystem** — Production multi-tenant setup connecting Meta WhatsApp Cloud API, n8n orchestration (sub-400ms response times), and self-hosted Chatwoot inside rootless Podman containers with Cloudflare Zero Trust access controls. *(Sanitized architecture & lessons learned coming soon!)*
+- **Omnichannel Messaging & Automation Ecosystem** — Production multi-tenant setup connecting Meta WhatsApp Cloud API, n8n orchestration (sub-400ms response times), and self-hosted Chatwoot inside rootless Podman containers with Cloudflare Zero Trust access controls.
 
 ---
 
