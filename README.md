@@ -17,7 +17,10 @@ Now I bring that mix of **enterprise battle scars and startup scrappiness** to t
 ### 🧰 Tech & Tools
 
 ![Linux](https://img.shields.io/badge/Linux-1f1f1f?style=flat-square&logo=linux&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
 ![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare_Zero_Trust-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![WhatsApp API](https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=flat-square&logo=whatsapp&logoColor=white)
@@ -26,7 +29,7 @@ Now I bring that mix of **enterprise battle scars and startup scrappiness** to t
 ---
 
 ### 📌 Highlighted Project
-- **Omnichannel Messaging & Automation Ecosystem** — Production multi-tenant setup connecting Meta WhatsApp Cloud API, n8n orchestration (sub-400ms response times), and self-hosted Chatwoot inside rootless Podman containers with Cloudflare Zero Trust access controls.
+- **Omnichannel Messaging & Automation Ecosystem** — Production multi-tenant setup connecting Meta WhatsApp Cloud API, n8n orchestration (sub-400ms response times), and self-hosted Chatwoot inside rootless Podman containers with Cloudflare Zero Trust access controls. *(Sanitized architecture & lessons learned coming soon!)*
 
 ---
 
